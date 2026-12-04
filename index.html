@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario dell'Avvento</title>
+<style>
+  * { box-sizing: border-box; }
+  html { background:#071a29; }
+  body {
+    margin:0; min-height:100vh; padding:clamp(10px,3vw,34px);
+    display:flex; justify-content:center; align-items:flex-start;
+    background:radial-gradient(ellipse at top,#193246 0%,#071a29 65%,#04121d 100%);
+  }
+  .calendar {
+    position:relative; width:min(100%,864px); aspect-ratio:3 / 4;
+    overflow:hidden; box-shadow:0 18px 60px rgba(0,0,0,.45);
+    background:#102334;
+  }
+  .calendar img {
+    display:block; width:100%; height:100%; object-fit:contain;
+  }
+  .door {
+    position:absolute; display:block; z-index:2;
+    border-radius:2px; outline:0;
+    background:rgba(255,255,255,0);
+    transition:background .18s ease, box-shadow .18s ease, transform .18s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .door:hover, .door:focus-visible {
+    background:rgba(255,226,154,.13);
+    box-shadow:inset 0 0 0 3px rgba(255,220,133,.92),0 0 18px rgba(255,213,112,.65);
+  }
+  .door:active { transform:scale(.97); }
+  .sr-only {
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+  @media (prefers-reduced-motion:reduce) { .door { transition:none; } }
+</style>
+</head>
+<body>
+<main class="calendar" aria-label="Calendario dell'Avvento interattivo">
+  <img src="calendario_avvento_grafica.jpeg" alt="Calendario dell'Avvento illustrato con un albero di Natale e 24 caselle decorate">
+      <a class="door" href="#" data-day="1" aria-label="Apri la sorpresa del 1 dicembre" style="left:44.2130%;top:23.5243%;width:11.3426%;height:8.5069%"><span class="sr-only">Casella 1</span></a>
+      <a class="door" href="#" data-day="2" aria-label="Apri la sorpresa del 2 dicembre" style="left:37.8472%;top:32.6389%;width:11.4583%;height:8.6806%"><span class="sr-only">Casella 2</span></a>
+      <a class="door" href="#" data-day="3" aria-label="Apri la sorpresa del 3 dicembre" style="left:50.6944%;top:32.6389%;width:11.3426%;height:8.6806%"><span class="sr-only">Casella 3</span></a>
+      <a class="door" href="#" data-day="4" aria-label="Apri la sorpresa del 4 dicembre" style="left:31.4815%;top:42.0139%;width:11.4583%;height:8.5069%"><span class="sr-only">Casella 4</span></a>
+      <a class="door" href="#" data-day="5" aria-label="Apri la sorpresa del 5 dicembre" style="left:43.9815%;top:42.0139%;width:11.4583%;height:8.5069%"><span class="sr-only">Casella 5</span></a>
+      <a class="door" href="#" data-day="6" aria-label="Apri la sorpresa del 6 dicembre" style="left:56.5972%;top:42.0139%;width:11.5741%;height:8.5069%"><span class="sr-only">Casella 6</span></a>
+      <a class="door" href="#" data-day="7" aria-label="Apri la sorpresa del 7 dicembre" style="left:25.2315%;top:51.1285%;width:11.4583%;height:8.5069%"><span class="sr-only">Casella 7</span></a>
+      <a class="door" href="#" data-day="8" aria-label="Apri la sorpresa del 8 dicembre" style="left:37.8472%;top:51.1285%;width:11.4583%;height:8.5069%"><span class="sr-only">Casella 8</span></a>
+      <a class="door" href="#" data-day="9" aria-label="Apri la sorpresa del 9 dicembre" style="left:50.3472%;top:51.1285%;width:11.5741%;height:8.5069%"><span class="sr-only">Casella 9</span></a>
+      <a class="door" href="#" data-day="10" aria-label="Apri la sorpresa del 10 dicembre" style="left:63.0787%;top:51.1285%;width:11.6898%;height:8.5069%"><span class="sr-only">Casella 10</span></a>
+      <a class="door" href="#" data-day="11" aria-label="Apri la sorpresa del 11 dicembre" style="left:18.9815%;top:60.4167%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 11</span></a>
+      <a class="door" href="#" data-day="12" aria-label="Apri la sorpresa del 12 dicembre" style="left:31.5972%;top:60.4167%;width:11.4583%;height:8.5938%"><span class="sr-only">Casella 12</span></a>
+      <a class="door" href="#" data-day="13" aria-label="Apri la sorpresa del 13 dicembre" style="left:44.0972%;top:60.4167%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 13</span></a>
+      <a class="door" href="#" data-day="14" aria-label="Apri la sorpresa del 14 dicembre" style="left:56.7130%;top:60.4167%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 14</span></a>
+      <a class="door" href="#" data-day="15" aria-label="Apri la sorpresa del 15 dicembre" style="left:69.3287%;top:60.4167%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 15</span></a>
+      <a class="door" href="#" data-day="16" aria-label="Apri la sorpresa del 16 dicembre" style="left:12.7315%;top:69.5312%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 16</span></a>
+      <a class="door" href="#" data-day="17" aria-label="Apri la sorpresa del 17 dicembre" style="left:25.3472%;top:69.5312%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 17</span></a>
+      <a class="door" href="#" data-day="18" aria-label="Apri la sorpresa del 18 dicembre" style="left:37.9630%;top:69.5312%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 18</span></a>
+      <a class="door" href="#" data-day="19" aria-label="Apri la sorpresa del 19 dicembre" style="left:50.5787%;top:69.5312%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 19</span></a>
+      <a class="door" href="#" data-day="20" aria-label="Apri la sorpresa del 20 dicembre" style="left:63.1944%;top:69.5312%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 20</span></a>
+      <a class="door" href="#" data-day="21" aria-label="Apri la sorpresa del 21 dicembre" style="left:75.8102%;top:69.5312%;width:11.5741%;height:8.5938%"><span class="sr-only">Casella 21</span></a>
+      <a class="door" href="#" data-day="22" aria-label="Apri la sorpresa del 22 dicembre" style="left:30.4398%;top:78.6458%;width:12.6157%;height:8.5938%"><span class="sr-only">Casella 22</span></a>
+      <a class="door" href="#" data-day="23" aria-label="Apri la sorpresa del 23 dicembre" style="left:44.2130%;top:78.6458%;width:12.6157%;height:8.5938%"><span class="sr-only">Casella 23</span></a>
+      <a class="door" href="#" data-day="24" aria-label="Apri la sorpresa del 24 dicembre" style="left:57.8704%;top:78.6458%;width:13.8889%;height:8.5938%"><span class="sr-only">Casella 24</span></a>
+</main>
+<script>
+/*
+  INSERISCI QUI TUTTI I LINK DELLE 24 CASELLE.
+  Cambia ogni "#" con l'indirizzo della sorpresa.
+  L'indice 0 corrisponde al giorno 1, l'indice 23 al giorno 24.
+*/
+const links = [
+  "https://share.gemini.google/6nhvmDJBcjVs", // 1 dicembre
+  "gioco_tecnologia.html", // 2 dicembre
+  "https://canva.link/95dtf3ecnqtjt2s", // 3 dicembre
+  "https://learningapps.org/view1838369", // 4 dicembre
+  "https://learningapps.org/view3876991", // 5 dicembre
+  "https://learningapps.org/view6765884", // 6 dicembre
+  "https://learningapps.org/view6761618", // 7 dicembre
+  "https://learningapps.org/view16253173", // 8 dicembre
+  "#", // 9 dicembre
+  "#", // 10 dicembre
+  "#", // 11 dicembre
+  "#", // 12 dicembre
+  "#", // 13 dicembre
+  "#", // 14 dicembre
+  "#", // 15 dicembre
+  "#", // 16 dicembre
+  "#", // 17 dicembre
+  "#", // 18 dicembre
+  "#", // 19 dicembre
+  "#", // 20 dicembre
+  "#", // 21 dicembre
+  "#", // 22 dicembre
+  "#", // 23 dicembre
+  "#"  // 24 dicembre
+];
+
+document.querySelectorAll(".door").forEach((door) => {
+  const day = Number(door.dataset.day);
+  const url = links[day - 1] || "#";
+  door.href = url;
+
+  if (url !== "#" && /^https?:\/\//i.test(url)) {
+    door.target = "_blank";
+    door.rel = "noopener noreferrer";
+  }
+
+  // Le caselle senza link restano visualizzate ma non fanno saltare la pagina.
+  door.addEventListener("click", (event) => {
+    if (url === "#") event.preventDefault();
+  });
+});
+</script>
+</body>
+</html>
